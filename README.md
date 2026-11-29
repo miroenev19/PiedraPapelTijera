@@ -7,8 +7,8 @@ Juego de consola contra la máquina, con partidas al mejor de N rondas (impar, 1
 **Cómo ejecutarlo:**
  
 ```bash
-javac Juego.java
-java Juego
+javac PiedraPapelTijera.java
+java PiedraPapelTijera
 ```
  
 Se puede jugar escribiendo `1`, `2`, `3` o el nombre de la jugada (piedra, papel, tijera). Los empates no cuentan como ronda ganada.
